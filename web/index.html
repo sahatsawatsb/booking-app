@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <title>Book a visit | Example Hair Studio</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Book a visit</h1>
+        <p>Example Hair Studio, open Monday to Saturday, 9:00 to 17:00</p>
+      </header>
+
+      <form id="booking-form">
+        <fieldset id="services">
+          <legend>Service</legend>
+        </fieldset>
+        <label>Date <input type="date" id="date" required></label>
+        <fieldset>
+          <legend>Time</legend>
+          <div id="times" aria-live="polite"></div>
+        </fieldset>
+        <div class="details">
+          <label>Name <input id="customer" autocomplete="name" maxlength="80" required></label>
+          <label>Phone <input id="phone" type="tel" autocomplete="tel" required></label>
+        </div>
+        <p id="message" role="alert"></p>
+        <button type="submit">Book</button>
+      </form>
+
+      <section id="done" hidden>
+        <h2 tabindex="-1">You are booked</h2>
+        <p id="summary"></p>
+        <p>Cancellation code <code id="code"></code></p>
+        <div class="buttons">
+          <button type="button" id="again">Book another</button>
+          <button type="button" id="cancel" class="secondary">Cancel this booking</button>
+        </div>
+        <p id="cancel-message" role="alert"></p>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
